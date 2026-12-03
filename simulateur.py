@@ -3,7 +3,7 @@
 
 def calculer_rentabilite(hashrate_th, puissance_w, cout_kwh, prix_btc, recompense_bloc=3.125, frais_pool=0.01):
     # 1. Estimation de la part du réseau (Hashrate total estimé à 600 EH/s)
-    hashrate_reseau_th = 600_000_000 
+    hashrate_reseau_th = 1_065_000_000 
     part_reseau = hashrate_th / hashrate_reseau_th
     
     # 2. Revenus quotidiens estimés (environ 144 blocs par jour)
