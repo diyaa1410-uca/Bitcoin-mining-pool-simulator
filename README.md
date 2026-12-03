@@ -11,7 +11,7 @@ Ce projet vise à simuler le fonctionnement d'un pool de minage Bitcoin et à an
 ## Membres de l'équipe et comptes GitHub
 - AZMOUN Diyaa (@diyaa1410-uca) : Développement du simulateur Python
 - SALIKA Fatima zohra (@SALIKAFatimazohra-boop]) : Recherche sur les pools de minage
-- CHENAOUI Maria (@en attente) : Analyse de la rentabilité
+- CHANAOUI Maria (@maria-chanaoui) : Analyse de la rentabilité
 
 ## Outils utilisés et usage de l'IA
 - GitHub Desktop, Python, Markdown.
